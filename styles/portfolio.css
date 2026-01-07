@@ -37,6 +37,9 @@
 
 header{
     background-color: #FFF8F3;
+    background: url("../images/developer.png"), url("../images/header_bg.png");
+    background-position: top left, bottom right;
+    background-repeat: no-repeat;
     padding-top: 50px ;
 }
 nav{
@@ -62,6 +65,7 @@ nav{
   }
 
   #banner{
+   /* border: 1px solid red;b*/
     margin: 47px 38px 0 23opx;
     display: flex;
     justify-content: space-between;
@@ -100,6 +104,4 @@ nav{
   #banner .banner image{
          max-width: 585px;
          vertical-align: middle;
-
-
-  }
+ }
